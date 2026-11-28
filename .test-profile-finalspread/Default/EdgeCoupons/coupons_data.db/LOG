@@ -1,0 +1,5 @@
+2026/11/27-23:39:15.907 834 Creating DB E:\WEB\carpeta\.test-profile-finalspread\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/11/27-23:39:16.252 834 Reusing MANIFEST E:\WEB\carpeta\.test-profile-finalspread\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/11/27-23:39:17.550 1ba0 Level-0 table #5: started
+2026/11/27-23:39:17.617 1ba0 Level-0 table #5: 683273 bytes OK
+2026/11/27-23:39:17.621 1ba0 Delete type=0 #3

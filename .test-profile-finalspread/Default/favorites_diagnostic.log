@@ -1,0 +1,12 @@
+2026-11-28 02:39:12.211: [INFO] CurrentProfilePath: E:\WEB\carpeta\.test-profile-finalspread\Default
+2026-11-28 02:39:12.211: [INFO] Profiles total count: 1
+2026-11-28 02:39:12.211: [INFO] Profile: name=Perfil 1 path=E:\WEB\carpeta\.test-profile-finalspread\Default lastActive=2026-11-28T02:39:12.186Z
+2026-11-28 02:39:12.211: [INFO] LastUsedProfileDir: E:\WEB\carpeta\.test-profile-finalspread\Default
+2026-11-28 02:39:12.211: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=E:\WEB\carpeta\.test-profile-finalspread\Default lastActive=2026-11-28T02:39:12.186Z
+2026-11-28 02:39:12.211: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 02:39:12.211: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 02:39:12.211: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 02:39:12.211: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 02:39:12.303: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-28 02:39:13.595: [INFO] VisibilityChanged: 0
+2026-11-28 02:39:16.937: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

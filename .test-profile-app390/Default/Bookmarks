@@ -1,0 +1,172 @@
+{
+   "checksum": "0792cb9cba139a07f1aab91256d299b6",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13331262562571980",
+            "date_last_used": "0",
+            "guid": "db375199-847e-4952-a15b-4349de150e97",
+            "id": "9",
+            "name": "ChatGPT",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://chat.openai.com/?model=text-davinci-002-render-sha",
+            "visit_count": 0
+         }, {
+            "date_added": "13331262614579609",
+            "date_last_used": "0",
+            "guid": "961543ac-7348-4996-8307-e4a1f455294e",
+            "id": "10",
+            "name": "WhatsApp",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://web.whatsapp.com/",
+            "visit_count": 0
+         }, {
+            "date_added": "13331690549633205",
+            "date_last_used": "0",
+            "guid": "b2e2f720-cfbe-4952-b5ad-bc03323e3bce",
+            "id": "11",
+            "name": "SIU Guaraní - Acceso",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://autogestion.iua.edu.ar/",
+            "visit_count": 0
+         }, {
+            "date_added": "13333581446810887",
+            "date_last_used": "0",
+            "guid": "fbad9348-b259-4eba-90b7-7cb59de531dd",
+            "id": "12",
+            "name": "Desmos | Calculadora Gráfica",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.desmos.com/calculator?lang=es",
+            "visit_count": 0
+         }, {
+            "date_added": "13335158876139086",
+            "date_last_used": "0",
+            "guid": "bb6be788-b74f-4616-bf40-948cb55d3eac",
+            "id": "13",
+            "name": "VirusTotal - Home",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.virustotal.com/gui/home/upload",
+            "visit_count": 0
+         }, {
+            "date_added": "13335836938129172",
+            "date_last_used": "0",
+            "guid": "0ade14ce-395d-49f8-a338-964dea3101f4",
+            "id": "14",
+            "name": "Video-to-mp3-converter descargar videos de youtube a mp3 - Convertidor youtube a mp3",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://video-to-mp3-converter.com/sexhttsl",
+            "visit_count": 0
+         }, {
+            "date_added": "13336755101482027",
+            "date_last_used": "0",
+            "guid": "c1c48f89-7449-4443-bec5-1b5dc8319f74",
+            "id": "15",
+            "name": "TerraMap",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://terramap.github.io/",
+            "visit_count": 0
+         }, {
+            "date_added": "13336852444460749",
+            "date_last_used": "0",
+            "guid": "610f1e14-a3f5-4702-b3bc-8bed92cb0c4a",
+            "id": "16",
+            "name": "panel.skynode.pro",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://panel.skynode.pro/server/555eb977/files",
+            "visit_count": 0
+         } ],
+         "date_added": "13440307110354350",
+         "date_last_used": "0",
+         "date_modified": "13336852444460749",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Barra de favoritos",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [ {
+            "date_added": "13357429033256744",
+            "date_last_used": "0",
+            "guid": "3c3cb6c0-06ac-489d-832b-52186ca78e68",
+            "id": "6",
+            "name": "Descarga de controladores de clase Coradir CDR para Windows 10, 8.1, 7, Vista, XP",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.driverscape.com/manufacturers/coradir/laptops-desktops/cdr-class/70807",
+            "visit_count": 0
+         }, {
+            "date_added": "13363930561407589",
+            "date_last_used": "0",
+            "guid": "6edb3b65-9850-477c-baf2-11a1ecb4f061",
+            "id": "7",
+            "name": "Slim rancher 2 para pc ultima versión",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://jeycaryatutorialesoficial.com/juegos/slim-rancher-2-para-pc-ultima-version/",
+            "visit_count": 0
+         }, {
+            "date_added": "13372631130589107",
+            "date_last_used": "0",
+            "guid": "a39f1e7b-0ac4-4958-ba79-7c40cffd6130",
+            "id": "8",
+            "name": "celular",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://www.doctorsim.com/bo-es/recargar-celular/checkout/pago/?stco=success",
+            "visit_count": 0
+         } ],
+         "date_added": "13440307110354350",
+         "date_last_used": "0",
+         "date_modified": "13372631130589107",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Otros favoritos",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13440307110354350",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Favoritos móviles",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "workspaces_v2": {
+         "children": [  ],
+         "date_added": "13440307110354350",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "75aa6670-344f-549d-b742-660f029506ab",
+         "id": "4",
+         "name": "Áreas de trabajo",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCNXZBCCiAQAAKg4QABgBIAAoBTAAOABAABIAKhg5cytYc1phNjFxeWN5UTVRVWMrVTNBPT1IA6AGDBKtAQgPEqgBChxyeTNIOWsxb25WbHZteHVJWlBNc29zRjZaZVE9EiRjMWM0OGY4OS03NDQ5LTQ0NDMtYmVjNS0xYjVkYzgzMTlmNzQYACAAKAAwn9qBgYkzOLbOj5PYMkC2zo+T2DJKHDdJNnhEeFA1UHZMYVUxYmw3ZzFuUUQ1NTNMST1aHyId9zFxaFpydG5Cc3BVU2g3a01VWXdIeDkxcW8wMD1lTZJdkMI+AmAFEq0BCA0SqAEKHDROUVZsL2FQV0VvRG1Qc0ExYlNHMktKd2NERT0SJGJiNmJlNzg4LWI3NGYtNDYxNi1iZjQwLTk0OGNiNTVkM2VhYxgAIAAoADCc2oGBiTM42tCPk9gyQNrQj5PYMkocdlkrRDRnc1prdGZVRGRDeUhCQ3NwQUVsdGdVPVofIh3eRmRuQWQwRkNoeXZpeFVadGJITldEVU9mcmowPWUXHmOtwj4CYAUSrQEIDBKoAQocQkF4T3E0K3p5K3lEWXZ4YnlxUDhKV0JOd3I0PRIkZmJhZDkzNDgtYjI1OS00ZWJhLTkwYjctN2NiNTlkZTUzMWRkGAAgACgAMJ7agYGJMzi5z4+T2DJAuc+Pk9gyShxOUDBBU2lXVi9ibnF4bnZpUmRSMzFCaTkzV0k9Wh8iHbxpMDkzN29FbkNOaWN1cWd3R1hsYUJVVmwveVk9ZYCMYRDCPgJgBRKsAQgLEqcBChxGYVBuQzVXaUtYUG85R2x4V0F4dFZNREFDYjg9EiRiMmUyZjcyMC1jZmJlLTQ5NTItYjVhZC1iYzAzMzIzZTNiY2UYACAAKAAwoNqBgYkzOJPOj5PYMkCTzo+T2DJKHERERW5UOUh6dElqS2Via00va1dkSmhHUFRpMD1aHiIceVhOOUFuWk9IdkR5LzJNVWI4MGU0OGdJWUVrPWWfxM8rwj4CYAUSrQEIEBKoAQoccU9SVk1nSUgybzgwWlNGV09uT1hGRnlYbkg0PRIkNjEwZjFlMTQtYTNmNS00NzAyLWIzYmMtOGJlZDkyY2IwYzRhGAAgACgAMJ3agYGJMzjjz4+T2DJA48+Pk9gyShxwbWcwdDJYL2l6KzJ3VHF4NTBtY2RDNGxBTzg9Wh8iHftpcWFNZTBodGxSUU50TFZqTGlqS3pyQzc1MGc9ZSLv8ezCPgJgBRKMAQgBEocBChx5eEovNmZ2a2VjcjdrcDVFUXpCNHRXTHBkYkU9EiQ3MWJjMTI2NS01YTIwLTU4NWMtYjRlOC1iN2ZhZjQzMDgwYzAYACAAKAAwi4qOidcyOO2SjonXMkDtko6J1zJKHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1lAAAAAMI+AmAAEowBCAIShwEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SJDJiNGZhZmQ4LWViMzYtNWZjZS04YzU3LTEwM2RiZjAzNjhhOBgAIAAoADCMio6J1zI4jJOOidcyQIyTjonXMkocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PWUAAAAAwj4CYAASrAEICRKnAQocejdRa0FYVURHQkFub1hRZ04zWXJLN3VWT3lZPRIkZGIzNzUxOTktODQ3ZS00OTUyLWExNWItNDM0OWRlMTUwZTk3GAAgACgAMMbKj5PYMjjgzo+T2DJA4M6Pk9gyShxEVlFzaHVOdzNTMHRnR2JEcEVDTEU5WHM4SWM9Wh4iHCtmYTJvWkZQTW1PVWJNeDFBcnA0S3pnWFBwOD1lfC1UgMI+AmAFEq0BCAgSqAEKHFVuNWd0UTY4UWh1S0RzT1FPT3FKZm5LVVd0Yz0SJGEzOWYxZTdiLTBhYzQtNDk1OC1iYTc5LTdjNDBjZmZkNjEzMBgAIAAoADDHyo+T2DI4js+Pk9gyQI7Pj5PYMkocV1ZvZk1UYU85dGZ0NEFZa2xWUnBDc2VWekxRPVofIh23REowcllhajZNeDZVWVlqV1VET3lKTDZ0YjBBPWXd+CAQwj4CYAUSrAEIBxKnAQocWGJOSi9nZ1AyaEszNnA5UmNDVnRmeTRxemRFPRIkNmVkYjNiNjUtOTg1MC00NzdjLWJhZjItMTFhMWVjYjRmMDYxGAAgACgAMMrKj5PYMjiL0I+T2DJAi9CPk9gyShw4Nm5OMU9FbXE1TzUyUkhmdDdTUHpGVlk5ejA9Wh4iHG5LM05zMGJmczl1dng3WGxzTUwvTFNwcnFmQT1lmCZ3yMI+AmAFEqwBCAoSpwEKHGtyc2lQVWFNQW13OHJwN2U2NWYzTkkzN2psRT0SJDk2MTU0M2FjLTczNDgtNDk5Ni04MzA3LWU0YTFmNDU1Mjk0ZRgAIAAoADDNyo+T2DI4/9CPk9gyQP/Qj5PYMkocSk40R1lVbjROWWRTdFdPOFhGd2VZM2YvUXRRPVoeIhxXV29ya24xUHIxUVBrOHdNSmZyU3JlYW5zYTA9ZRX0gJjCPgJgBRKMAQgDEocBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiQ0OTJkMTBmNS00YWUyLTUxZGMtOTBmZi1iZjZjNDQxYmM1MGEYACAAKAAwkYqOidcyONCTjonXMkDQk46J1zJKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1lAAAAAMI+AmAAEowBCAQShwEKHHdSQnJaTCs2UEE5YXZLZ2pOUDdKWERMY2Z2cz0SJGY4YzY4NWU1LTAxZDYtNTUyMS05NWUwLWFmOTE3MGY1ZTk0MBgAIAAoADCX5vPjpDM4yOjz46QzQMjo8+OkM0ocbm14NjVzUUR2eEk4VGdFZXYrQStudHRvU240PWUAAAAAwj4CYAASrQEIDhKoAQocTmkwMGtVWHhhcVpTZEVsRlNNUXN2RjJ3bHdZPRIkMGFkZTE0Y2UtMzk1ZC00OWY4LWEzMzgtOTY0ZGVhMzEwMWY0GAAgACgAMJvagYGJMzie0Y+T2DJAntGPk9gyShxPc2JaSUp4OXpaeER5WW5jM1ppN1dCZXkyWXc9Wh8iHe9jWXRHSWZxVVh4OVZKaDM4dXpwcU14MkRoWWM9ZWT3Ae3CPgJgBRKsAQgGEqcBChxsRlZmNzBlblFSV2FMR08waHJBOElpUE1oTUE9EiQzYzNjYjZjMC0wNmFjLTQ4OWQtODMyYi01MjE4NmNhNzhlNjgYACAAKAAwy8qPk9gyOLjQj5PYMkC40I+T2DJKHEI0Sk4zOE9DWVg5YXg0dkNUS09yZHZncFkzZz1aHiIcaytOQnphajdFdmF2ZERQWnhWVDkvM2RiNDZrPWWzSEuFwj4CYAUwADgA",
+   "version": 1
+}

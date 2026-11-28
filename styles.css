@@ -59,22 +59,6 @@ button:focus-visible, summary:focus-visible {
   align-items: center;
 }
 
-.masthead {
-  width: min(100%, 520px);
-  min-height: 45px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  color: var(--parchment);
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  font-size: 0.78rem;
-}
-
-.masthead p { margin: 0; }
-.masthead__ornament { color: var(--gold); font-size: 0.7rem; }
-
 .book-area {
   width: 100%;
   display: flex;
@@ -236,10 +220,6 @@ button:focus-visible, summary:focus-visible {
 .page__ornament { color: var(--gold); text-align: center; }
 .page__ornament--top { margin: 10px 0 26px; font-size: 1.4rem; }
 .page__ornament--bottom { position: absolute; right: 26px; bottom: 22px; font-size: 1.6rem; }
-.reserved-space { min-height: clamp(90px, 18vh, 170px); }
-.reserved-space--celebration { min-height: 70px; }
-.reserved-space--ending { min-height: clamp(80px, 14vh, 140px); }
-
 .story-copy {
   max-width: 58ch;
   margin-inline: auto;
@@ -253,125 +233,209 @@ button:focus-visible, summary:focus-visible {
 .story-copy p:last-child { margin-bottom: 0; }
 .page__corner-flourish { position: absolute; right: 18px; bottom: 12px; color: var(--gold); font-size: 1.6rem; }
 
+.story-copy--opening { font-size: clamp(1.02rem, 1.2vw, 1.12rem); }
+.story-copy--intro { margin-bottom: 16px; font-size: clamp(0.98rem, 1.15vw, 1.08rem); }
+.story-copy--intro p { margin-bottom: 0.78em; }
+.story-copy--celebration, .story-copy--ending { font-size: clamp(1.05rem, 1.3vw, 1.18rem); }
+.story-copy--continuation { margin-top: 20px; padding-top: 18px; border-top: 1px solid rgba(198, 163, 107, 0.62); }
+
 .aviary {
   position: relative;
-  min-height: 158px;
-  margin: 14px 0 20px;
-  overflow: hidden;
-  border: 1px solid rgba(112, 75, 53, 0.2);
-  border-radius: 48% 48% 12px 12px / 32% 32% 12px 12px;
-  background: linear-gradient(180deg, rgba(130, 151, 184, 0.16), rgba(217, 185, 138, 0.18));
+  margin: 18px 0 16px;
+  padding: 13px;
+  border: 1px solid rgba(112, 75, 53, 0.28);
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(130, 151, 184, 0.14), rgba(217, 185, 138, 0.18));
 }
 
-.aviary__canopy { position: absolute; inset: 0 8px 24px; }
-.branch {
+.aviary__status { margin-bottom: 12px; }
+.bird-counter { margin: 0 0 8px; color: var(--ink); font-size: 0.94rem; font-weight: 700; }
+.bird-counter span { color: var(--leather); font-variant-numeric: tabular-nums; }
+.bird-progress {
+  height: 9px;
+  overflow: hidden;
+  border: 1px solid rgba(112, 75, 53, 0.38);
+  border-radius: 999px;
+  background: rgba(112, 75, 53, 0.12);
+}
+.bird-progress__fill {
+  width: 0;
+  height: 100%;
+  display: block;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--green), var(--gold));
+  transition: width 240ms ease;
+}
+
+.bird-dialogue {
+  margin: 0 0 13px;
+  padding: 12px 14px;
+  border: 1px solid rgba(198, 163, 107, 0.84);
+  border-radius: 9px;
+  background: rgba(242, 228, 200, 0.96);
+  box-shadow: 0 5px 13px rgba(73, 56, 45, 0.1), inset 0 0 0 3px rgba(255, 255, 255, 0.23);
+}
+.bird-dialogue__name { margin: 0 0 5px; color: var(--leather); font-family: var(--font-ui); font-size: 0.76rem; font-weight: 800; letter-spacing: 0.1em; }
+.bird-dialogue__message { margin: 0; color: var(--ink); font-family: var(--font-reading); font-size: 1rem; line-height: 1.5; text-wrap: pretty; }
+
+.tree-scene {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 9px 5px;
+  border: 1px solid rgba(112, 75, 53, 0.2);
+  border-radius: 44% 44% 12px 12px / 12% 12% 12px 12px;
+  background: linear-gradient(180deg, rgba(130, 151, 184, 0.16), rgba(229, 209, 167, 0.26));
+}
+.tree-scene__foliage { position: absolute; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; }
+.tree-trunk {
   position: absolute;
-  right: -5%;
-  bottom: 21px;
-  left: -5%;
-  height: 8px;
+  bottom: -18%;
+  left: 48%;
+  width: 24px;
+  height: 58%;
+  border-radius: 50% 50% 0 0;
+  background: linear-gradient(90deg, #896445, #704b35 48%, #9a7650);
+  transform: rotate(2deg);
+}
+.tree-branch {
+  position: absolute;
+  z-index: 0;
+  height: 7px;
   border-radius: 50%;
   background: linear-gradient(180deg, #9a7650, #704b35);
-  transform: rotate(-4deg);
 }
-
-.leaf {
+.tree-branch--one { top: 42%; left: 4%; width: 65%; transform: rotate(-7deg); }
+.tree-branch--two { top: 64%; right: 3%; width: 62%; transform: rotate(5deg); }
+.tree-leaf {
   position: absolute;
   width: 36px;
   height: 18px;
-  border: 1px solid rgba(73, 56, 45, 0.22);
+  border: 1px solid rgba(73, 56, 45, 0.18);
   border-radius: 100% 0 100% 0;
-  background: #82966d;
-  opacity: 0.72;
+  background: rgba(130, 150, 109, 0.74);
 }
-.leaf--one { top: 16px; left: 12%; transform: rotate(15deg); }
-.leaf--two { top: 37px; left: 34%; transform: rotate(68deg); }
-.leaf--three { top: 12px; right: 23%; transform: rotate(30deg); }
-.leaf--four { top: 52px; right: 8%; transform: rotate(-10deg); }
-.leaf--five { top: 69px; left: 20%; transform: rotate(76deg); }
-.leaf--six { top: 28px; right: 43%; transform: rotate(-24deg); }
+.tree-leaf--one { top: 6%; left: 12%; transform: rotate(18deg); }
+.tree-leaf--two { top: 15%; right: 13%; transform: rotate(28deg); }
+.tree-leaf--three { bottom: 9%; left: 15%; transform: rotate(72deg); }
+.tree-leaf--four { right: 18%; bottom: 12%; transform: rotate(-14deg); }
 
-.bird-shape {
-  position: absolute;
-  z-index: 2;
-  width: 25px;
-  height: 20px;
-  border: 1px solid rgba(73, 56, 45, 0.42);
-  border-radius: 58% 52% 48% 50%;
-  background: #d9b98a;
-  box-shadow: inset -5px -3px 0 rgba(112, 75, 53, 0.12);
+.bird-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-auto-rows: 78px;
+  gap: 4px 2px;
 }
-.bird-shape::before {
+.bird-target {
+  position: relative;
+  min-width: 0;
+  min-height: 68px;
+  display: grid;
+  place-items: center;
+  padding: 2px;
+  border: 1px solid transparent;
+  border-radius: 13px;
+  background: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+.bird-target:hover { background: rgba(242, 228, 200, 0.42); }
+.bird-target:focus-visible { outline: 3px solid var(--blue); outline-offset: -1px; }
+.bird-target.is-discovered { border-color: rgba(112, 75, 53, 0.5); background: rgba(242, 228, 200, 0.46); }
+.bird-target.is-discovered::after {
   position: absolute;
-  top: -7px;
-  right: -3px;
-  width: 13px;
-  height: 13px;
-  border: 1px solid rgba(73, 56, 45, 0.42);
+  top: 1px;
+  right: 2px;
+  width: 18px;
+  height: 18px;
+  display: grid;
+  place-items: center;
   border-radius: 50%;
-  background: #e5d1a7;
+  color: #f2e4c8;
+  background: var(--leather);
+  content: "✓";
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.bird-figure { position: relative; width: 54px; height: 48px; display: block; --bird-color: #82966d; }
+.bird-figure__body {
+  position: absolute;
+  bottom: 5px;
+  left: 8px;
+  width: 37px;
+  height: 27px;
+  border: 1px solid rgba(73, 56, 45, 0.52);
+  border-radius: 58% 54% 48% 52%;
+  background: var(--bird-color);
+  box-shadow: inset -5px -3px 0 rgba(73, 56, 45, 0.1);
+}
+.bird-figure__wing {
+  position: absolute;
+  bottom: 10px;
+  left: 18px;
+  width: 17px;
+  height: 12px;
+  border: 1px solid rgba(73, 56, 45, 0.34);
+  border-radius: 70% 35% 70% 35%;
+  background: rgba(242, 228, 200, 0.62);
+  transform: rotate(-18deg);
+}
+.bird-figure__head {
+  position: absolute;
+  top: 1px;
+  right: 4px;
+  width: 18px;
+  height: 18px;
+  border: 1px solid rgba(73, 56, 45, 0.52);
+  border-radius: 50%;
+  background: var(--bird-color);
+}
+.bird-figure__head::after {
+  position: absolute;
+  top: 6px;
+  right: 4px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--ink);
   content: "";
 }
-.bird-shape::after {
+.bird-figure__beak {
   position: absolute;
-  top: -2px;
-  right: -8px;
+  top: 7px;
+  right: 0;
   width: 0;
   height: 0;
   border-top: 3px solid transparent;
   border-bottom: 3px solid transparent;
-  border-left: 6px solid #c6a36b;
-  content: "";
+  border-left: 6px solid var(--gold);
 }
-.bird-shape--1 { top: 37%; left: 8%; }
-.bird-shape--2 { top: 21%; left: 22%; transform: scale(.88); }
-.bird-shape--3 { top: 45%; left: 35%; transform: scale(1.05); }
-.bird-shape--4 { top: 25%; left: 48%; transform: scale(.94); }
-.bird-shape--5 { top: 49%; left: 63%; }
-.bird-shape--6 { top: 24%; right: 17%; transform: scale(.9); }
-.bird-shape--7 { top: 48%; right: 4%; transform: scale(1.04); }
-.bird-shape--8 { top: 60%; left: 18%; transform: scale(.88); }
-.bird-shape--9 { top: 61%; left: 49%; }
-.bird-shape--10 { top: 58%; right: 23%; transform: scale(.92); }
-
-.aviary__caption {
+.bird-figure__tail {
   position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  margin: 0;
-  padding: 4px 8px;
-  color: #49382d;
-  background: rgba(242, 228, 200, 0.9);
-  font-family: var(--font-reading);
-  font-size: 0.78rem;
-  font-style: italic;
-  text-align: center;
+  bottom: 7px;
+  left: 1px;
+  width: 12px;
+  height: 7px;
+  border: 1px solid rgba(73, 56, 45, 0.38);
+  border-radius: 2px 0 0 2px;
+  background: var(--bird-color);
+  transform: rotate(-12deg);
 }
+.bird-target:nth-child(4n + 2) .bird-figure { --bird-color: #8297b8; }
+.bird-target:nth-child(4n + 3) .bird-figure { --bird-color: #a18ab8; }
+.bird-target:nth-child(4n + 4) .bird-figure { --bird-color: #d9b98a; }
+.bird-target.is-fluttering .bird-figure { animation: bird-flutter 560ms ease-in-out; }
 
-.voices { margin-top: 10px; }
-.voices h2 { margin-bottom: 8px; }
-.voice {
-  border-top: 1px solid rgba(112, 75, 53, 0.24);
-  font-family: var(--font-reading);
-}
-.voice:last-child { border-bottom: 1px solid rgba(112, 75, 53, 0.24); }
-.voice summary {
-  min-height: 42px;
-  padding: 10px 4px;
-  color: var(--leather);
-  cursor: pointer;
-  font-family: var(--font-ui);
-  font-size: 0.93rem;
-  font-weight: 700;
-}
-.voice blockquote {
-  margin: 0 0 14px;
-  padding: 0 8px 0 16px;
-  border-left: 2px solid var(--gold);
-  font-size: 0.95rem;
-  line-height: 1.55;
-}
+.bird-index { margin-top: 12px; border-top: 1px solid rgba(112, 75, 53, 0.28); border-bottom: 1px solid rgba(112, 75, 53, 0.28); }
+.bird-index summary { min-height: 44px; padding: 11px 4px; color: var(--leather); cursor: pointer; font-size: 0.91rem; font-weight: 700; }
+.bird-index ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 8px; margin: 0; padding: 0 4px 12px; list-style: none; }
+.bird-index__button { min-height: 44px; padding: 8px 6px; border: 0; border-radius: 6px; color: var(--ink); background: rgba(229, 209, 167, 0.55); cursor: pointer; text-align: left; }
+.bird-index__button:hover { background: rgba(198, 163, 107, 0.28); }
+.bird-index__button[aria-pressed="true"]::after { color: var(--leather); content: "  ✓"; font-weight: 800; }
 
 .collective-message {
   display: grid;
@@ -394,6 +458,8 @@ button:focus-visible, summary:focus-visible {
   text-align: center;
 }
 .collective-message__star { padding-top: 2px; color: var(--leather); }
+
+.story-copy--continuation { font-size: 1rem; }
 
 .page--four { display: flex; flex-direction: column; justify-content: center; }
 .celebration { position: relative; width: 190px; height: 150px; margin: 0 auto 8px; display: grid; place-items: center; }
@@ -450,7 +516,6 @@ button:focus-visible, summary:focus-visible {
 .cover__frame { position: absolute; inset: 23px; border: 1px solid rgba(198, 163, 107, 0.38); pointer-events: none; }
 .cover__emblem { color: var(--gold); font-size: 1.8rem; }
 .cover__title { max-width: 10ch; font-family: var(--font-display); font-size: clamp(2.2rem, 4vw, 3.8rem); line-height: 1; text-align: center; text-wrap: balance; }
-.cover__subtitle { letter-spacing: 0.15em; text-transform: uppercase; }
 .cover__instruction { position: absolute; bottom: 42px; padding: 10px 16px; border: 1px solid rgba(242, 228, 200, 0.5); border-radius: 999px; font-size: 0.88rem; letter-spacing: 0.04em; }
 .cover:hover { background-color: #765239; }
 .book.is-open .cover { visibility: hidden; opacity: 0; transform: rotateY(-106deg); pointer-events: none; }
@@ -501,6 +566,12 @@ button:focus-visible, summary:focus-visible {
   to { opacity: 1; transform: perspective(1100px) rotateY(0) translateX(0); }
 }
 
+@keyframes bird-flutter {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  28% { transform: translateY(-6px) rotate(-5deg); }
+  62% { transform: translateY(1px) rotate(4deg); }
+}
+
 @media (min-width: 900px) {
   .book-controls { width: min(100%, 560px); }
 }
@@ -525,7 +596,9 @@ button:focus-visible, summary:focus-visible {
   .page--one h1 { font-size: clamp(2.8rem, 11vw, 4rem); }
   .story-copy { font-size: clamp(1.08rem, 4.5vw, 1.2rem); line-height: 1.68; }
   .page--three { padding-inline: clamp(17px, 5vw, 30px); }
-  .aviary { min-height: 170px; }
+  .bird-grid { grid-auto-rows: 72px; }
+  .bird-target { min-height: 64px; }
+  .bird-dialogue__message { font-size: 1.02rem; }
   .book-controls { width: min(100%, 520px); margin-top: 16px; }
   .keyboard-hint { margin-top: 8px; }
   .cover { inset: 0; border-radius: 9px; transform-origin: left center; }
@@ -536,9 +609,13 @@ button:focus-visible, summary:focus-visible {
 
 @media (max-width: 420px) {
   .experience { padding-inline: 10px; }
-  .masthead { min-height: 38px; font-size: 0.7rem; }
   .page { padding-inline: 19px; }
   .page--three { padding-inline: 15px; }
+  .aviary { padding: 9px; }
+  .bird-grid { grid-auto-rows: 68px; gap: 3px 1px; }
+  .bird-target { min-height: 60px; padding: 0; }
+  .bird-figure { transform: scale(.9); }
+  .bird-target.is-fluttering .bird-figure { animation: bird-flutter 560ms ease-in-out; }
   .book-controls { gap: 6px; }
   .button--arrow { min-width: 44px; padding-inline: 11px; }
   .button__label { display: none; }

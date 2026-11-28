@@ -1,0 +1,27 @@
+2026-11-28 02:38:30.655: [INFO] CurrentProfilePath: E:\WEB\carpeta\.test-profile-app390\Default
+2026-11-28 02:38:30.655: [INFO] Profiles total count: 1
+2026-11-28 02:38:30.655: [INFO] Profile: name=Perfil 1 path=E:\WEB\carpeta\.test-profile-app390\Default lastActive=2026-11-28T02:38:30.636Z
+2026-11-28 02:38:30.656: [INFO] LastUsedProfileDir: E:\WEB\carpeta\.test-profile-app390\Default
+2026-11-28 02:38:30.656: [INFO] MostRecentlyActiveProfile: name=Perfil 1 path=E:\WEB\carpeta\.test-profile-app390\Default lastActive=2026-11-28T02:38:30.636Z
+2026-11-28 02:38:30.656: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 02:38:30.656: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 02:38:30.656: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 02:38:30.656: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 02:38:30.720: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-28 02:38:35.509: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-28 02:38:35.512: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-11-28 02:38:35.516: [INFO] Primary account changed.
+2026-11-28 02:38:35.516: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-11-28 02:38:35.531: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-11-28 02:38:41.888: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:41.889: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:41.889: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:41.889: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:41.890: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:41.890: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:41.890: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:41.891: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:41.891: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:41.892: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:41.892: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-28 02:38:42.363: [INFO] Sync initialization duration: 6696ms

@@ -12,12 +12,6 @@
   </head>
   <body>
     <main class="experience">
-      <header class="masthead" aria-label="Cumpleaños de Farix">
-        <span class="masthead__ornament" aria-hidden="true">✦</span>
-        <p>Farix <span aria-hidden="true">·</span> 20</p>
-        <span class="masthead__ornament" aria-hidden="true">✦</span>
-      </header>
-
       <section class="book-area" aria-label="Libro de cumpleaños">
         <div class="book" id="book" data-state="closed">
           <div class="endpaper" aria-hidden="true"></div>
@@ -29,10 +23,15 @@
               <span class="page__folio" aria-hidden="true">I</span>
               <div class="page__ornament page__ornament--top" aria-hidden="true">✦</div>
               <div class="page__opening">
-                <p class="eyebrow">Una historia para Farix</p>
                 <h1 id="page-one-title" tabindex="-1">El comienzo</h1>
                 <div class="page__rule" aria-hidden="true"><span>❧</span></div>
-                <div class="reserved-space" aria-hidden="true"></div>
+                <div class="story-copy story-copy--opening">
+                  <p>Había una vez una joven llamada Farix, que tenía una manera muy especial de ver el mundo.</p>
+                  <p>Para ella, cada día podía convertirse en una aventura, cada pequeño detalle podía esconder una historia y cada hoja en blanco era una oportunidad para crear algo nuevo.</p>
+                  <p>Pero esta no era una historia cualquiera. Era una historia dedicada a alguien que, sin saberlo, había inspirado muchos pequeños mundos con su imaginación.</p>
+                  <p>Y hoy, en una ocasión muy especial, algunas sorpresas habían viajado desde lugares lejanos para llegar hasta sus páginas.</p>
+                  <p>Así comienza esta historia...</p>
+                </div>
               </div>
               <div class="page__ornament page__ornament--bottom" aria-hidden="true">❦</div>
             </article>
@@ -55,51 +54,78 @@
               <span class="page__folio" aria-hidden="true">III</span>
               <p class="eyebrow">Página III</p>
               <h1 id="page-three-title" tabindex="-1">Los periquitos viajeros</h1>
-              <div class="aviary" aria-hidden="true">
-                <div class="aviary__canopy">
-                  <span class="leaf leaf--one"></span><span class="leaf leaf--two"></span>
-                  <span class="leaf leaf--three"></span><span class="leaf leaf--four"></span>
-                  <span class="leaf leaf--five"></span><span class="leaf leaf--six"></span>
-                  <span class="branch"></span>
-                  <span class="bird-shape bird-shape--1"></span><span class="bird-shape bird-shape--2"></span>
-                  <span class="bird-shape bird-shape--3"></span><span class="bird-shape bird-shape--4"></span>
-                  <span class="bird-shape bird-shape--5"></span><span class="bird-shape bird-shape--6"></span>
-                  <span class="bird-shape bird-shape--7"></span><span class="bird-shape bird-shape--8"></span>
-                  <span class="bird-shape bird-shape--9"></span><span class="bird-shape bird-shape--10"></span>
-                </div>
-                <p class="aviary__caption">La bandada espera entre las ramas</p>
+              <div class="story-copy story-copy--intro">
+                <p>Pero la historia todavía tenía una sorpresa preparada.</p>
+                <p>Desde tierras lejanas, una pequeña bandada de viajeros había emprendido un largo recorrido. Habían atravesado bosques, montañas y cielos desconocidos con una misión muy especial: llegar a tiempo para desearle un feliz cumpleaños a Farix.</p>
+                <p>Al llegar, encontraron un árbol perfecto para descansar y decidieron esconderse entre sus ramas. Aunque, conociendo a algunos de ellos, no todos eran especialmente buenos escondiéndose...</p>
+                <p>Diez periquitos habían llegado para celebrar, pero se habían dispersado por todo el árbol. Cada uno tenía algo que decirle a Farix.</p>
+                <p>¿Podrás encontrarlos a todos?</p>
               </div>
 
-              <section class="voices" aria-labelledby="voices-title">
-                <h2 id="voices-title">Voces de la bandada</h2>
-                <details class="voice">
-                  <summary>El filósofo</summary>
-                  <blockquote>“Lo único que debés temer es al paso del tiempo. Es malo... no te espera para que cumplas tus sueños”.</blockquote>
-                </details>
-                <details class="voice">
-                  <summary>El asustadizo</summary>
-                  <blockquote>“¡Vine a desearte un feliz cumple, pero ese perico me asustó! ¡Y feliz cumple!”.</blockquote>
-                </details>
-                <details class="voice">
-                  <summary>El artista</summary>
-                  <blockquote>“¡Oye! ¿Y cuándo vas a dibujarme? ¡Exijo un retrato! ¡Tengo un perfil precioso!”.</blockquote>
-                </details>
-                <details class="voice">
-                  <summary>El soñador</summary>
-                  <blockquote>“Nunca dejes de imaginar mundos nuevos. Quién sabe... quizás algún día alguien pueda vivir dentro de uno de tus dibujos”.</blockquote>
-                </details>
-                <details class="voice">
-                  <summary>El mensajero</summary>
-                  <blockquote>“¡Psst! Antes de irme... todos los periquitos queríamos decirte algo: que nunca te falten motivos para sonreír, sueños por cumplir y personas que quieran verte feliz. ¡Te queremos, Farix!”.</blockquote>
-                </details>
-              </section>
+              <section class="aviary" aria-labelledby="bird-counter-label">
+                <div class="aviary__status">
+                  <p id="bird-counter-label" class="bird-counter" role="status" aria-live="polite" aria-atomic="true">Periquitos encontrados: <span id="bird-count">0</span>/10</p>
+                  <div class="bird-progress" id="bird-progress" role="progressbar" aria-label="Progreso de periquitos encontrados" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+                    <span class="bird-progress__fill" id="bird-progress-fill"></span>
+                  </div>
+                </div>
 
-              <!-- This approved greeting is revealed after the discovery interaction is implemented in a later stage. -->
-              <aside class="collective-message" aria-label="Felicitación colectiva" aria-live="polite" hidden>
-                <span class="collective-message__star" aria-hidden="true">✧</span>
-                <p>¡LO LOGRASTE! ¡Encontraste a todos! Bueno, algunos nos escondimos porque no queríamos trabajar demasiado... Pero vinimos todos a desearte un cumpleaños maravilloso. ¡FELICES 20, FARIX!</p>
-                <span class="collective-message__star" aria-hidden="true">✧</span>
-              </aside>
+                <section class="bird-dialogue" id="bird-dialogue" aria-live="polite" aria-atomic="true" hidden>
+                  <p class="bird-dialogue__name" id="bird-dialogue-name"></p>
+                  <p class="bird-dialogue__message" id="bird-dialogue-message"></p>
+                </section>
+
+                <div class="tree-scene">
+                  <div class="tree-scene__foliage" aria-hidden="true">
+                    <span class="tree-leaf tree-leaf--one"></span>
+                    <span class="tree-leaf tree-leaf--two"></span>
+                    <span class="tree-leaf tree-leaf--three"></span>
+                    <span class="tree-leaf tree-leaf--four"></span>
+                    <span class="tree-trunk"></span>
+                    <span class="tree-branch tree-branch--one"></span>
+                    <span class="tree-branch tree-branch--two"></span>
+                  </div>
+                  <div class="bird-grid" id="bird-grid" role="group" aria-label="Diez periquitos escondidos en el árbol">
+                    <button class="bird-target" type="button" data-bird-id="filosofo" aria-label="Descubrir al Filósofo"><span class="bird-figure" aria-hidden="true"><span class="bird-figure__body"></span><span class="bird-figure__wing"></span><span class="bird-figure__head"></span><span class="bird-figure__beak"></span><span class="bird-figure__tail"></span></span></button>
+                    <button class="bird-target" type="button" data-bird-id="asustadizo" aria-label="Descubrir al Asustadizo"><span class="bird-figure" aria-hidden="true"><span class="bird-figure__body"></span><span class="bird-figure__wing"></span><span class="bird-figure__head"></span><span class="bird-figure__beak"></span><span class="bird-figure__tail"></span></span></button>
+                    <button class="bird-target" type="button" data-bird-id="artista" aria-label="Descubrir al Artista"><span class="bird-figure" aria-hidden="true"><span class="bird-figure__body"></span><span class="bird-figure__wing"></span><span class="bird-figure__head"></span><span class="bird-figure__beak"></span><span class="bird-figure__tail"></span></span></button>
+                    <button class="bird-target" type="button" data-bird-id="sonador" aria-label="Descubrir al Soñador"><span class="bird-figure" aria-hidden="true"><span class="bird-figure__body"></span><span class="bird-figure__wing"></span><span class="bird-figure__head"></span><span class="bird-figure__beak"></span><span class="bird-figure__tail"></span></span></button>
+                    <button class="bird-target" type="button" data-bird-id="mensajero" aria-label="Descubrir al Mensajero"><span class="bird-figure" aria-hidden="true"><span class="bird-figure__body"></span><span class="bird-figure__wing"></span><span class="bird-figure__head"></span><span class="bird-figure__beak"></span><span class="bird-figure__tail"></span></span></button>
+                    <button class="bird-target" type="button" data-bird-id="aventurero" aria-label="Descubrir al Aventurero"><span class="bird-figure" aria-hidden="true"><span class="bird-figure__body"></span><span class="bird-figure__wing"></span><span class="bird-figure__head"></span><span class="bird-figure__beak"></span><span class="bird-figure__tail"></span></span></button>
+                    <button class="bird-target" type="button" data-bird-id="bromista" aria-label="Descubrir al Bromista"><span class="bird-figure" aria-hidden="true"><span class="bird-figure__body"></span><span class="bird-figure__wing"></span><span class="bird-figure__head"></span><span class="bird-figure__beak"></span><span class="bird-figure__tail"></span></span></button>
+                    <button class="bird-target" type="button" data-bird-id="romantico" aria-label="Descubrir al Romántico de los cuentos"><span class="bird-figure" aria-hidden="true"><span class="bird-figure__body"></span><span class="bird-figure__wing"></span><span class="bird-figure__head"></span><span class="bird-figure__beak"></span><span class="bird-figure__tail"></span></span></button>
+                    <button class="bird-target" type="button" data-bird-id="guardian" aria-label="Descubrir al Guardián"><span class="bird-figure" aria-hidden="true"><span class="bird-figure__body"></span><span class="bird-figure__wing"></span><span class="bird-figure__head"></span><span class="bird-figure__beak"></span><span class="bird-figure__tail"></span></span></button>
+                    <button class="bird-target" type="button" data-bird-id="mensajero-suenos" aria-label="Descubrir al Mensajero de los sueños"><span class="bird-figure" aria-hidden="true"><span class="bird-figure__body"></span><span class="bird-figure__wing"></span><span class="bird-figure__head"></span><span class="bird-figure__beak"></span><span class="bird-figure__tail"></span></span></button>
+                  </div>
+                </div>
+
+                <details class="bird-index">
+                  <summary>Elegir un periquito por nombre</summary>
+                  <ul>
+                    <li><button class="bird-index__button" type="button" data-bird-id="filosofo">Filósofo</button></li>
+                    <li><button class="bird-index__button" type="button" data-bird-id="asustadizo">Asustadizo</button></li>
+                    <li><button class="bird-index__button" type="button" data-bird-id="artista">Artista</button></li>
+                    <li><button class="bird-index__button" type="button" data-bird-id="sonador">Soñador</button></li>
+                    <li><button class="bird-index__button" type="button" data-bird-id="mensajero">Mensajero</button></li>
+                    <li><button class="bird-index__button" type="button" data-bird-id="aventurero">Aventurero</button></li>
+                    <li><button class="bird-index__button" type="button" data-bird-id="bromista">Bromista</button></li>
+                    <li><button class="bird-index__button" type="button" data-bird-id="romantico">Romántico de los cuentos</button></li>
+                    <li><button class="bird-index__button" type="button" data-bird-id="guardian">Guardián</button></li>
+                    <li><button class="bird-index__button" type="button" data-bird-id="mensajero-suenos">Mensajero de los sueños</button></li>
+                  </ul>
+                </details>
+
+                <aside class="collective-message" id="collective-message" aria-live="polite" aria-atomic="true" hidden>
+                  <span class="collective-message__star" aria-hidden="true">✧</span>
+                  <p>¡LO LOGRASTE! ¡Encontraste a todos! Bueno, algunos nos escondimos porque no queríamos trabajar demasiado... Pero vinimos todos a desearte un cumpleaños maravilloso. ¡FELICES 20, FARIX!</p>
+                  <span class="collective-message__star" aria-hidden="true">✧</span>
+                </aside>
+
+                <section class="story-copy story-copy--continuation" id="chapter-continuation" aria-label="Continuación de la historia" hidden>
+                  <p>Con todos reunidos y la misión cumplida, los pequeños viajeros estaban felices. Habían conseguido entregar sus saludos y compartir un momento especial.</p>
+                  <p>Pero todavía quedaba una parte de la historia por descubrir...</p>
+                </section>
+              </section>
             </article>
 
             <article class="page page--four" data-page="4" aria-labelledby="page-four-title" hidden>
@@ -113,7 +139,13 @@
               </div>
               <h1 id="page-four-title" tabindex="-1">¡Felices 20, Farix!</h1>
               <div class="page__rule" aria-hidden="true"><span>❧</span></div>
-              <div class="reserved-space reserved-space--celebration" aria-hidden="true"></div>
+              <div class="story-copy story-copy--celebration">
+                <p>Y así, entre dibujos, aventuras y visitantes inesperados, llegó el momento de celebrar.</p>
+                <p>Veinte años de historias que ya fueron escritas, de momentos que merecen ser recordados y de otros tantos que todavía esperan convertirse en recuerdos.</p>
+                <p>Que nunca falten nuevos caminos por recorrer, personas con quienes compartirlos y motivos para seguir sonriendo.</p>
+                <p>Porque cumplir años no significa terminar un capítulo, sino tener la oportunidad de comenzar muchos más.</p>
+                <p>¡Felices 20, Farix!</p>
+              </div>
             </article>
 
             <article class="page page--five" data-page="5" aria-labelledby="page-five-title" hidden>
@@ -122,7 +154,15 @@
               <div class="ending-mark" aria-hidden="true"><span>✧</span><span>·</span><span>✧</span></div>
               <h1 id="page-five-title" tabindex="-1">Y la historia continúa...</h1>
               <div class="page__rule" aria-hidden="true"><span>❧</span></div>
-              <div class="reserved-space reserved-space--ending" aria-hidden="true"></div>
+              <div class="story-copy story-copy--ending">
+                <p>Y cuando parecía que el cuento había llegado a su última página, el narrador se detuvo un instante.</p>
+                <p>Miró todas las aventuras que habían quedado atrás y sonrió al recordar que ninguna historia verdaderamente especial termina por completo.</p>
+                <p>Todavía quedan mundos por imaginar, personajes por conocer, lugares por descubrir y muchísimas páginas en blanco esperando ser llenadas.</p>
+                <p>Quizás algún día, al mirar hacia atrás, Farix descubra que las aventuras más bonitas fueron aquellas que todavía no sabía que estaban por comenzar.</p>
+                <p>Por ahora, este pequeño libro llega a su fin.</p>
+                <p>Pero su historia...</p>
+                <p>Esa continúa.</p>
+              </div>
               <button class="button button--quiet close-book" id="close-book" type="button">
                 <span aria-hidden="true">✦</span> Cerrar el libro
               </button>
@@ -133,7 +173,6 @@
             <span class="cover__frame" aria-hidden="true"></span>
             <span class="cover__emblem" aria-hidden="true">✦</span>
             <span class="cover__title">El comienzo</span>
-            <span class="cover__subtitle">Farix <span aria-hidden="true">·</span> 20</span>
             <span class="cover__instruction">Abrir el libro</span>
           </button>
         </div>
