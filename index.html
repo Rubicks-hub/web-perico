@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#49382d">
+    <meta name="description" content="Un libro de cumpleaños para Farix.">
+    <title>El comienzo — Cumpleaños de Farix</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="experience">
+      <header class="masthead" aria-label="Cumpleaños de Farix">
+        <span class="masthead__ornament" aria-hidden="true">✦</span>
+        <p>Farix <span aria-hidden="true">·</span> 20</p>
+        <span class="masthead__ornament" aria-hidden="true">✦</span>
+      </header>
+
+      <section class="book-area" aria-label="Libro de cumpleaños">
+        <div class="book" id="book" data-state="closed">
+          <div class="endpaper" aria-hidden="true"></div>
+
+          <div class="spread" id="spread" aria-label="Páginas del libro" hidden>
+            <div class="gutter" aria-hidden="true"></div>
+
+            <article class="page page--one" data-page="1" aria-labelledby="page-one-title" hidden>
+              <span class="page__folio" aria-hidden="true">I</span>
+              <div class="page__ornament page__ornament--top" aria-hidden="true">✦</div>
+              <div class="page__opening">
+                <p class="eyebrow">Una historia para Farix</p>
+                <h1 id="page-one-title" tabindex="-1">El comienzo</h1>
+                <div class="page__rule" aria-hidden="true"><span>❧</span></div>
+                <div class="reserved-space" aria-hidden="true"></div>
+              </div>
+              <div class="page__ornament page__ornament--bottom" aria-hidden="true">❦</div>
+            </article>
+
+            <article class="page page--two" data-page="2" aria-labelledby="page-two-title" hidden>
+              <span class="page__folio" aria-hidden="true">II</span>
+              <p class="eyebrow">Página II</p>
+              <h1 id="page-two-title" tabindex="-1">Una artista de mundos infinitos</h1>
+              <div class="page__rule" aria-hidden="true"><span>❧</span></div>
+              <div class="story-copy">
+                <p>Farix siempre ha tenido una forma especial de mirar el mundo.</p>
+                <p>Donde otros ven una hoja en blanco, ella encuentra la posibilidad de dar vida al arte. Los lápices bailan al compás de su imaginación, construyendo algo visualmente hermoso.</p>
+                <p>Ha creado personajes con historias profundas y mundos enteros donde algunos desearían vivir y otros preferirían no hacerlo. Mundos llenos de colores y fantasía, capaces de abordar temas delicados e importantes a través de una historia que todavía se está escribiendo.</p>
+                <p>Y aunque aún quedan muchísimas cosas por descubrir, hay algo que nunca debería cambiar: esa curiosidad que la impulsa a crear.</p>
+              </div>
+              <span class="page__corner-flourish" aria-hidden="true">❧</span>
+            </article>
+
+            <article class="page page--three" data-page="3" aria-labelledby="page-three-title" hidden>
+              <span class="page__folio" aria-hidden="true">III</span>
+              <p class="eyebrow">Página III</p>
+              <h1 id="page-three-title" tabindex="-1">Los periquitos viajeros</h1>
+              <div class="aviary" aria-hidden="true">
+                <div class="aviary__canopy">
+                  <span class="leaf leaf--one"></span><span class="leaf leaf--two"></span>
+                  <span class="leaf leaf--three"></span><span class="leaf leaf--four"></span>
+                  <span class="leaf leaf--five"></span><span class="leaf leaf--six"></span>
+                  <span class="branch"></span>
+                  <span class="bird-shape bird-shape--1"></span><span class="bird-shape bird-shape--2"></span>
+                  <span class="bird-shape bird-shape--3"></span><span class="bird-shape bird-shape--4"></span>
+                  <span class="bird-shape bird-shape--5"></span><span class="bird-shape bird-shape--6"></span>
+                  <span class="bird-shape bird-shape--7"></span><span class="bird-shape bird-shape--8"></span>
+                  <span class="bird-shape bird-shape--9"></span><span class="bird-shape bird-shape--10"></span>
+                </div>
+                <p class="aviary__caption">La bandada espera entre las ramas</p>
+              </div>
+
+              <section class="voices" aria-labelledby="voices-title">
+                <h2 id="voices-title">Voces de la bandada</h2>
+                <details class="voice">
+                  <summary>El filósofo</summary>
+                  <blockquote>“Lo único que debés temer es al paso del tiempo. Es malo... no te espera para que cumplas tus sueños”.</blockquote>
+                </details>
+                <details class="voice">
+                  <summary>El asustadizo</summary>
+                  <blockquote>“¡Vine a desearte un feliz cumple, pero ese perico me asustó! ¡Y feliz cumple!”.</blockquote>
+                </details>
+                <details class="voice">
+                  <summary>El artista</summary>
+                  <blockquote>“¡Oye! ¿Y cuándo vas a dibujarme? ¡Exijo un retrato! ¡Tengo un perfil precioso!”.</blockquote>
+                </details>
+                <details class="voice">
+                  <summary>El soñador</summary>
+                  <blockquote>“Nunca dejes de imaginar mundos nuevos. Quién sabe... quizás algún día alguien pueda vivir dentro de uno de tus dibujos”.</blockquote>
+                </details>
+                <details class="voice">
+                  <summary>El mensajero</summary>
+                  <blockquote>“¡Psst! Antes de irme... todos los periquitos queríamos decirte algo: que nunca te falten motivos para sonreír, sueños por cumplir y personas que quieran verte feliz. ¡Te queremos, Farix!”.</blockquote>
+                </details>
+              </section>
+
+              <!-- This approved greeting is revealed after the discovery interaction is implemented in a later stage. -->
+              <aside class="collective-message" aria-label="Felicitación colectiva" aria-live="polite" hidden>
+                <span class="collective-message__star" aria-hidden="true">✧</span>
+                <p>¡LO LOGRASTE! ¡Encontraste a todos! Bueno, algunos nos escondimos porque no queríamos trabajar demasiado... Pero vinimos todos a desearte un cumpleaños maravilloso. ¡FELICES 20, FARIX!</p>
+                <span class="collective-message__star" aria-hidden="true">✧</span>
+              </aside>
+            </article>
+
+            <article class="page page--four" data-page="4" aria-labelledby="page-four-title" hidden>
+              <span class="page__folio" aria-hidden="true">IV</span>
+              <p class="eyebrow">Página IV</p>
+              <div class="celebration" aria-hidden="true">
+                <span class="celebration__spark celebration__spark--one">✦</span>
+                <span class="celebration__spark celebration__spark--two">✧</span>
+                <span class="celebration__number">20</span>
+                <span class="celebration__spark celebration__spark--three">✦</span>
+              </div>
+              <h1 id="page-four-title" tabindex="-1">¡Felices 20, Farix!</h1>
+              <div class="page__rule" aria-hidden="true"><span>❧</span></div>
+              <div class="reserved-space reserved-space--celebration" aria-hidden="true"></div>
+            </article>
+
+            <article class="page page--five" data-page="5" aria-labelledby="page-five-title" hidden>
+              <span class="page__folio" aria-hidden="true">V</span>
+              <p class="eyebrow">Página V</p>
+              <div class="ending-mark" aria-hidden="true"><span>✧</span><span>·</span><span>✧</span></div>
+              <h1 id="page-five-title" tabindex="-1">Y la historia continúa...</h1>
+              <div class="page__rule" aria-hidden="true"><span>❧</span></div>
+              <div class="reserved-space reserved-space--ending" aria-hidden="true"></div>
+              <button class="button button--quiet close-book" id="close-book" type="button">
+                <span aria-hidden="true">✦</span> Cerrar el libro
+              </button>
+            </article>
+          </div>
+
+          <button class="cover" id="open-book" type="button" aria-expanded="false" aria-controls="spread">
+            <span class="cover__frame" aria-hidden="true"></span>
+            <span class="cover__emblem" aria-hidden="true">✦</span>
+            <span class="cover__title">El comienzo</span>
+            <span class="cover__subtitle">Farix <span aria-hidden="true">·</span> 20</span>
+            <span class="cover__instruction">Abrir el libro</span>
+          </button>
+        </div>
+
+        <nav class="book-controls" id="book-controls" aria-label="Navegación del libro" hidden>
+          <button class="button button--arrow" id="previous-page" type="button" aria-label="Página anterior">
+            <span aria-hidden="true">←</span><span class="button__label">Anterior</span>
+          </button>
+          <p class="page-status" id="page-status" aria-live="polite" aria-atomic="true">Página 1 de 5</p>
+          <button class="button button--arrow" id="next-page" type="button" aria-label="Página siguiente">
+            <span class="button__label">Siguiente</span><span aria-hidden="true">→</span>
+          </button>
+        </nav>
+        <p class="keyboard-hint" id="keyboard-hint" hidden>También podés avanzar con las flechas del teclado.</p>
+      </section>
+
+      <footer class="colophon" aria-label="Fin de la experiencia">
+        <span aria-hidden="true">❦</span>
+      </footer>
+    </main>
+  </body>
+</html>
